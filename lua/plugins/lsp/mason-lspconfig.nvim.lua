@@ -3,8 +3,16 @@ return {
 	version = '2.*',
 	event = { 'BufReadPre', 'BufNewFile' },
 	dependencies = {
-		'mason-org/mason.nvim',
-		'neovim/nvim-lspconfig',
+		{
+			'mason-org/mason.nvim',
+			version = '2.*',
+			cmd = { 'Mason', 'MasonInstall', 'MasonUpdate', 'MasonUninstall' },
+			opts = {},
+		},
+		{
+			'neovim/nvim-lspconfig',
+			version = '2.*',
+		},
 	},
 	opts = {
 		automatic_enable = {

@@ -11,10 +11,7 @@ return {
 		},
 	},
 	keys = {
-		{
-			'<F4>',
-			function() require('tiny-code-action').code_action({}) end,
-			'LSP Code Action',
-		},
+		{ 'gra', function() require('tiny-code-action').code_action({}) end, desc = 'LSP Code Action' },
+		{ '<F4>', function() require('tiny-code-action').code_action({}) end, desc = 'LSP Code Action' },
 	},
 }

@@ -1,0 +1,10 @@
+{
+	"region": {
+		"prefix": "region",
+		"body": [
+			"//region: ${1:name}",
+			"$TM_SELECTED_TEXT",
+			"//endregion"
+		]
+	}
+}
