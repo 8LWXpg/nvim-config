@@ -3,6 +3,7 @@
 return {
 	'nvim-treesitter/nvim-treesitter-textobjects',
 	branch = 'main',
+	init = function() vim.g.no_plugin_maps = true end,
 	keys = {
 		{
 			'af',
@@ -29,10 +30,10 @@ return {
 			desc = 'inner class',
 		},
 		{
-			'as',
+			'is',
 			function() require('nvim-treesitter-textobjects.select').select_textobject('@local.scope', 'locals') end,
 			mode = { 'x', 'o' },
-			desc = 'around scope',
+			desc = 'inner scope',
 		},
 		{
 			']m',

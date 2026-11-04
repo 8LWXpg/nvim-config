@@ -11,6 +11,9 @@ return {
 				useCorrectCasing = true,
 				whitespaceBetweenParameters = true,
 			},
+			rename = {
+				acceptDisclaimer = true,
+			},
 		},
 	},
 }
