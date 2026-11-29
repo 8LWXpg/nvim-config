@@ -71,7 +71,7 @@ vim.api.nvim_create_autocmd('LspProgress', {
 		progress[client.id] = vim.tbl_filter(function(v) return table.insert(msg, v.msg) or not v.done end, p)
 
 		local spinner = { '⠋', '⠙', '⠹', '⠸', '⠼', '⠴', '⠦', '⠧', '⠇', '⠏' }
-		vim.notify(table.concat(msg, '\n'), 'info', {
+		vim.notify(table.concat(msg, '\n'), vim.log.levels.INFO, {
 			id = 'lsp_progress',
 			title = client.name,
 			opts = function(notif)
