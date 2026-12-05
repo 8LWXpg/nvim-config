@@ -1,3 +1,5 @@
+-- vim.lsp.log.set_level(vim.log.levels.DEBUG)
+
 -- Experimental Lua module loader
 vim.loader.enable()
 require('vim._core.ui2').enable({})
@@ -12,7 +14,6 @@ vim.o.mouse = 'a' -- Enable mouse click
 vim.o.clipboard = 'unnamedplus' -- Using system clipboard
 vim.o.swapfile = false -- Disable creating swap file
 vim.o.wrap = false -- no line wrap
-vim.o.fileformat = 'unix' -- Set default line ending to LF
 vim.o.fileformats = 'unix,dos'
 vim.o.winborder = 'rounded'
 vim.o.sidescroll = 4
@@ -80,11 +81,7 @@ vim.api.nvim_create_autocmd('FileChangedShellPost', {
 vim.api.nvim_create_autocmd('BufWritePre', {
 	pattern = '*',
 	callback = function()
-		if vim.bo.fileformat == 'dos' then
-			vim.bo.fileformat = 'unix'
-		elseif vim.fn.has('win32') ~= 0 then
-			vim.fn.execute('%s/\\r//g', 'silent!')
-		end
+		if vim.bo.fileformat == 'dos' then vim.bo.fileformat = 'unix' end
 	end,
 	desc = 'Convert CRLF to LF on save',
 })

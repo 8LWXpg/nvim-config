@@ -4,6 +4,7 @@ return {
 			codeFormatting = {
 				autoCorrectAliases = true,
 				avoidSemicolonsAsLineTerminators = true,
+				ignoreOneLineBlock = true,
 				pipelineIndentationStyle = 'IncreaseIndentationForFirstPipeline',
 				preset = 'OTBS',
 				trimWhitespaceAroundPipe = true,
@@ -11,6 +12,7 @@ return {
 				useCorrectCasing = true,
 				whitespaceBetweenParameters = true,
 			},
+			enableReferencesCodeLens = false,
 			rename = {
 				acceptDisclaimer = true,
 			},
