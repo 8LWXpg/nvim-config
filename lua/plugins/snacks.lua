@@ -1,4 +1,5 @@
 vim.api.nvim_create_user_command('Bx', function() Snacks.bufdelete.delete() end, {})
+vim.api.nvim_create_user_command('BX', function() Snacks.bufdelete.other() end, {})
 
 return {
 	'folke/snacks.nvim',
