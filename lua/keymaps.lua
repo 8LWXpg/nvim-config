@@ -7,6 +7,8 @@ keyset('v', 'K', ":m '<-2<CR>gv=gv", { desc = 'Move selected lines up' })
 keyset('n', '<C-S-v>', '<C-v>', { desc = 'V-Block' })
 keyset('n', '<F2>', vim.lsp.buf.rename, { desc = 'LSP Rename' })
 keyset('n', 'gl', vim.diagnostic.open_float, { desc = 'Show Diagnostics' })
+keyset('n', '<C-J>', 'Qj', { desc = 'Add cursor and move down' })
+keyset('n', '<C-K>', 'Qk', { desc = 'Add cursor and move up' })
 
 -- Incremental selection treesitter/lsp
 keyset({ 'n', 'x', 'o' }, '<C-n>', function()

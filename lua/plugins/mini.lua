@@ -17,7 +17,9 @@ return {
 		'nvim-mini/mini.pairs',
 		version = '*',
 		event = 'InsertEnter',
-		opts = {},
+		opts = {
+			modes = { insert = true, command = true, terminal = false },
+		},
 	},
 	{
 		'nvim-mini/mini.surround',
