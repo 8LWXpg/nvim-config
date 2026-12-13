@@ -1,7 +1,7 @@
 return {
 	'romus204/tree-sitter-manager.nvim',
 	version = '*',
-	event = { 'BufReadPost', 'BufNewFile' },
+	cmd = { 'TSManager', 'TSUpdate', 'TSUninstall' },
 	build = ':TSUpdate!',
 	opts = {},
 }

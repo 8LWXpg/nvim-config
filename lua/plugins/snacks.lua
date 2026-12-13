@@ -41,6 +41,7 @@ return {
 		picker = {
 			enabled = true,
 			sources = {
+				explorer = { layout = { layout = { width = 30 } } },
 				files = { exclude = { '*.pdf' } },
 				grep = { exclude = { '*.pdf' } },
 				grep_word = { exclude = { '*.pdf' } },

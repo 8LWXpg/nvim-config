@@ -16,7 +16,7 @@ return {
 	{
 		'nvim-mini/mini.pairs',
 		version = '*',
-		event = 'InsertEnter',
+		event = { 'BufReadPost', 'BufNewFile' },
 		opts = {
 			modes = { insert = true, command = true, terminal = false },
 		},

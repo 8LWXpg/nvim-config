@@ -4,6 +4,7 @@ return {
 	cmd = 'CodeDiff',
 	opts = {
 		diff = {
+			layout = 'inline',
 			ignore_trim_whitespace = true,
 		},
 		explorer = {
