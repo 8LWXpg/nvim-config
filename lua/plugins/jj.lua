@@ -1,5 +1,9 @@
 return {
 	'nicolasgb/jj.nvim',
 	version = '*',
-	opts = {},
+	cmd = 'J',
+	---@type jj.Config
+	opts = {
+		diff = { backend = 'codediff' },
+	},
 }
