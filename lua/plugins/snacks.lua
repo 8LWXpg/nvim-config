@@ -48,10 +48,8 @@ return {
 						---@param item snacks.picker.explorer.Item
 						diff_overlay = function(picker, item)
 							if not item or item.dir then return end
-							vim.schedule(function()
-								picker:action('confirm')
-								require('mini.diff').toggle_overlay(0)
-							end)
+							picker:action('confirm')
+							vim.schedule(function() require('mini.diff').toggle_overlay(0) end)
 						end,
 					},
 					layout = { layout = { width = 30 } },
@@ -83,6 +81,7 @@ return {
 		{ '<leader>e', function() Snacks.explorer() end, desc = 'File Explorer' },
 		-- Find
 		{ '<leader>ff', function() Snacks.picker.files() end, desc = 'Find files' },
+		{ '<leader>fb', function() Snacks.picker.buffers() end, desc = 'Buffers' },
 		{ '<leader>fp', function() Snacks.picker.projects() end, desc = 'Projects' },
 
 		-- Search
@@ -93,7 +92,7 @@ return {
 		-- LSP
 		{ 'gd', function() Snacks.picker.lsp_definitions() end, desc = 'Goto Definition' },
 		{ 'gD', function() Snacks.picker.lsp_declarations() end, desc = 'Goto Declaration' },
-		{ 'grr', function() Snacks.picker.lsp_references() end, nowait = true, desc = 'References' },
+		{ 'gR', function() Snacks.picker.lsp_references() end, nowait = true, desc = 'References' },
 		{ 'gI', function() Snacks.picker.lsp_implementations() end, desc = 'Goto Implementation' },
 		{ 'gy', function() Snacks.picker.lsp_type_definitions() end, desc = 'Goto T[y]pe Definition' },
 		{ '<leader>ss', function() Snacks.picker.lsp_symbols() end, desc = 'LSP Symbols' },

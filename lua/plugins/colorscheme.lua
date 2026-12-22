@@ -1,6 +1,5 @@
 return {
 	{
-		enabled = false,
 		'catppuccin/nvim',
 		name = 'catppuccin',
 		priority = 1000,
@@ -11,6 +10,7 @@ return {
 		init = function() vim.cmd([[colorscheme catppuccin-mocha]]) end,
 	},
 	{
+		enabled = false,
 		'folke/tokyonight.nvim',
 		lazy = false,
 		priority = 1000,

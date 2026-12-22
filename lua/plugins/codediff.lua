@@ -10,6 +10,7 @@ return {
 		explorer = {
 			width = 30,
 			initial_focus = 'modified',
+			focus_on_select = true,
 			file_filter = { ignore = { '*.pdf', '*lock*', '*.png' } },
 		},
 	},
