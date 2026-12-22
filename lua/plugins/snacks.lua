@@ -41,7 +41,24 @@ return {
 		picker = {
 			enabled = true,
 			sources = {
-				explorer = { layout = { layout = { width = 30 } } },
+				explorer = {
+					actions = {
+						---@type snacks.picker.Action.fn
+						---@param picker snacks.Picker
+						---@param item snacks.picker.explorer.Item
+						diff_overlay = function(picker, item)
+							if not item or item.dir then return end
+							vim.schedule(function()
+								picker:action('confirm')
+								require('mini.diff').toggle_overlay(0)
+							end)
+						end,
+					},
+					layout = { layout = { width = 30 } },
+					win = { list = {
+						keys = { ['<S-d>'] = 'diff_overlay' },
+					} },
+				},
 				files = { exclude = { '*.pdf' } },
 				grep = { exclude = { '*.pdf' } },
 				grep_word = { exclude = { '*.pdf' } },
