@@ -8,6 +8,9 @@ vim.api.nvim_create_autocmd('FileType', {
 	end,
 })
 
+---@diagnostic disable-next-line: undefined-global
+vim.api.nvim_create_user_command('MiniDiff', function() MiniDiff.toggle_overlay() end)
+
 return {
 	{
 		'nmac427/guess-indent.nvim',
