@@ -24,7 +24,7 @@ vim.opt.whichwrap:append('<>hl')
 vim.opt.fillchars:append({ diff = '╱', foldopen = '', foldclose = '' })
 
 vim.wo.number = true -- add line numbers
-vim.wo.relativenumber = true
+-- vim.wo.relativenumber = true
 vim.wo.cursorline = true -- highlight current line
 
 -- Disable netrw completely

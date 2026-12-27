@@ -80,10 +80,10 @@ return {
 		{ '<leader>:', function() Snacks.picker.command_history() end, desc = 'Command History' },
 		{ '<leader>e', function() Snacks.explorer() end, desc = 'File Explorer' },
 		-- Find
-		{ '<leader>ff', function() Snacks.picker.files() end, desc = 'Find files' },
+		{ '<leader>ff', function() Snacks.picker.files() end, desc = 'Files' },
+		{ '<leader>fF', function() Snacks.picker.files({ hidden = true }) end, desc = 'Hidden files' },
 		{ '<leader>fb', function() Snacks.picker.buffers() end, desc = 'Buffers' },
 		{ '<leader>fp', function() Snacks.picker.projects() end, desc = 'Projects' },
-
 		-- Search
 		{ '<leader>sk', function() Snacks.picker.keymaps() end, desc = 'Keymaps' },
 		{ '<leader>sw', function() Snacks.picker.grep_word() end, desc = 'Visual selection or word', mode = { 'n', 'x' } },
